@@ -86096,7 +86096,7 @@ h=e.arj(B.Ct,B.q,"\u0627\u0644\u0645\u062a\u062c\u0631 \u0648\u0627\u0644\u0645\
 g=o.length===0?"\u0627\u0644\u0627\u0633\u0645 \u0648\u0627\u0644\u0635\u0648\u0631\u0629 \u0648\u0627\u0644\u0645\u062d\u0627\u0641\u0638\u0629":"\u0631\u0642\u0645\u0643: "+o
 g=e.arj(B.aB4,B.l1,"\u062a\u0639\u062f\u064a\u0644 \u0645\u0639\u0644\u0648\u0645\u0627\u062a\u064a",g,new A.bPx(e,a,c))
 f=B.a5.u(0.35)
-B.c.B(k,A.a([r,B.ad,s,B.mj,new A.G(B.as_,l,d),i,h,g,B.X,A.dV(!1,d,d,B.aEu,d,d,d,B.a5S,d,d,d,e.gbpK(),d,A.fP(d,d,B.k,d,d,d,d,d,d,B.a5,d,d,B.dh,d,new A.bl(A.x(18),B.E),new A.aH(f,1.3,B.K,-1),d,d,B.bTS,d)),B.b4,A.C(A.a([A.IY("assets/images/logo.png",B.y,d,new A.bPy(),d,18,18),B.aa,new A.c6(1,B.aD,A.h("\u0623\u0643\u0627\u062f\u064a\u0645\u064a \xb7 \u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.38",d,1,B.L,d,d,B.bP,d,d,d,d),d)],j),B.j,d,B.aT,B.e,0,d)],j))}return A.c7(d,B.a3,A.hU(A.bo(A.a([A.b6(new A.bS(B.It,new A.G(B.dJ,A.E(k,B.F,d,B.d,B.e,0,B.l),d),d),d,d)],j),B.p,d,d,new A.O(0,m+6,0,24),d,!1,B.G,!1),B.q,m,e.gaTO()),d,!1,d,d)},
+B.c.B(k,A.a([r,B.ad,s,B.mj,new A.G(B.as_,l,d),i,h,g,B.X,A.dV(!1,d,d,B.aEu,d,d,d,B.a5S,d,d,d,e.gbpK(),d,A.fP(d,d,B.k,d,d,d,d,d,d,B.a5,d,d,B.dh,d,new A.bl(A.x(18),B.E),new A.aH(f,1.3,B.K,-1),d,d,B.bTS,d)),B.b4,A.C(A.a([A.IY("assets/images/logo.png",B.y,d,new A.bPy(),d,18,18),B.aa,new A.c6(1,B.aD,A.h("\u0623\u0643\u0627\u062f\u064a\u0645\u064a \xb7 \u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.39",d,1,B.L,d,d,B.bP,d,d,d,d),d)],j),B.j,d,B.aT,B.e,0,d)],j))}return A.c7(d,B.a3,A.hU(A.bo(A.a([A.b6(new A.bS(B.It,new A.G(B.dJ,A.E(k,B.F,d,B.d,B.e,0,B.l),d),d),d,d)],j),B.p,d,d,new A.O(0,m+6,0,24),d,!1,B.G,!1),B.q,m,e.gaTO()),d,!1,d,d)},
 bbR(a){var s=B.b.M(a*1325)
 if(s>=1e6)return A.dZ(B.b.M(s/1e5)/10)+"\u0645"
 if(s>=1e4)return A.dZ(B.b.M(s/1000))+" \u0623\u0644\u0641"
@@ -86567,7 +86567,7 @@ s.push(A.FA(r,new A.c8o(e),e.e,a2.$1(50),B.Cy,!1,!0))
 s.push(new A.a8(d,a2.$1(10),d,d))
 s.push(B.a7C)
 s.push(B.bG)
-s.push(A.h("\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.38",d,d,d,d,d,B.jj,B.t,d,d,d))
+s.push(A.h("\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.0.39",d,d,d,d,d,B.jj,B.t,d,d,d))
 return A.Pm(A.c7(d,B.a3,new A.abB(A.E(A.a([a,new A.G(new A.O(20,0,20,a0+4),A.E(s,B.F,d,B.d,B.e,0,B.l),d)],q),B.F,d,B.d,B.e,0,B.l),d),d,!1,d,d),c,t.ev)}}
 A.c8h.prototype={
 $0(){return this.a.e=!0},
