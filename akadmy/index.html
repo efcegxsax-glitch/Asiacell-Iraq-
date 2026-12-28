@@ -45,6 +45,22 @@
 
   <title>أكاديمي</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    /* Flutter lays out right to left itself; its own area stays left to right so
+       the web's <video> and other HTML views land where they are drawn. */
+    flutter-view, flt-glass-pane { direction: ltr; }
+    html, body { margin: 0; height: 100%; background-color: #260004; }
+    body {
+      background-image: url("assets/assets/launch/first.webp");
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+    @media (min-aspect-ratio: 17/25) { body { background-size: 68vh auto; } }
+    @media (prefers-reduced-motion: reduce) {
+      body { background-image: url("assets/assets/launch/still.webp"); }
+    }
+  </style>
 </head>
 <body>
   <!--
